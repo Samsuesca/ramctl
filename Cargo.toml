@@ -1,0 +1,19 @@
+[package]
+name = "ramctl"
+version = "0.1.0"
+edition = "2021"
+description = "CLI tool for RAM management on macOS (Apple Silicon)"
+authors = ["ramctl contributors"]
+license = "MIT"
+
+[[bin]]
+name = "ramctl"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+colored = "2"
+sysinfo = "0.31"
+bytesize = "1"
+tabled = "0.16"
+ctrlc = "3"
